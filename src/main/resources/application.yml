@@ -1,8 +1,16 @@
 spring:
   application:
     name: fish-ai-agent
+  profiles:
+    active: local
+#  ai:
+#    dashscope:
+#      api-key: {api-key}
+#      chat:
+#        options:
+#          model: qwen-plus
 server:
-  port: 8123
+  port: 8080
   servlet:
     context-path: /api
 # springdoc-openapi
